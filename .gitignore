@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+node_modules/
+.env
+.env.*
+.dev.vars
+dist/
+.next/
+.wrangler/
+.open-next/
+dev.db
+*.sqlite
+.vercel/
+src/generated/
